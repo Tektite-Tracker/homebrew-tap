@@ -5,13 +5,13 @@
 class Tektite < Formula
   desc "Git-like, local-first work tracking for humans and agents"
   homepage "https://github.com/tektite-tracker/tektite"
-  version "0.5.0"
+  version "0.6.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/Tektite-Tracker/tektite/releases/download/v0.5.0/tektite_0.5.0_darwin_amd64.tar.gz"
-      sha256 "a896875a296eb27d1bb5d7d564091269d762ec6b25e88136577d892305b935ed"
+      url "https://github.com/Tektite-Tracker/tektite/releases/download/v0.6.0/tektite_0.6.0_darwin_amd64.tar.gz"
+      sha256 "afc9cbbb1008cda94f72f53b5c353440196cb7dbad4972f6a8cadb5b3a14b972"
 
       define_method(:install) do
         bin.install "tektite"
@@ -19,8 +19,8 @@ class Tektite < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/Tektite-Tracker/tektite/releases/download/v0.5.0/tektite_0.5.0_darwin_arm64.tar.gz"
-      sha256 "dbb4834185ce3ed5616a8f2c87b3caaee45d2583d7674e558e52c0b9fa24d600"
+      url "https://github.com/Tektite-Tracker/tektite/releases/download/v0.6.0/tektite_0.6.0_darwin_arm64.tar.gz"
+      sha256 "9a9a5b0cd0e12c5bfb55d8a84d621d36ca134742003799976065252ec125508f"
 
       define_method(:install) do
         bin.install "tektite"
@@ -31,16 +31,16 @@ class Tektite < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Tektite-Tracker/tektite/releases/download/v0.5.0/tektite_0.5.0_linux_amd64.tar.gz"
-      sha256 "571cffb33104af5d6686a64cdcedc51d049f829f8662ee729fb0600a51c6d2a4"
+      url "https://github.com/Tektite-Tracker/tektite/releases/download/v0.6.0/tektite_0.6.0_linux_amd64.tar.gz"
+      sha256 "0305261e195c68197c01c1d6cdeb363406dc18c80fb92b35178e36bac0fc3824"
       define_method(:install) do
         bin.install "tektite"
         bin.install_symlink "tektite" => "tk"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Tektite-Tracker/tektite/releases/download/v0.5.0/tektite_0.5.0_linux_arm64.tar.gz"
-      sha256 "781e3a1704a0738a99294555a378e9d240627e9110678d3a99f01a2c3ccfdccd"
+      url "https://github.com/Tektite-Tracker/tektite/releases/download/v0.6.0/tektite_0.6.0_linux_arm64.tar.gz"
+      sha256 "b457897d0f71efa630db68f67316281fdc3699e373476d11d32ce319cf5bb016"
       define_method(:install) do
         bin.install "tektite"
         bin.install_symlink "tektite" => "tk"
